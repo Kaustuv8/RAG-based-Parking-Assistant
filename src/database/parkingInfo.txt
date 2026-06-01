@@ -1,0 +1,31 @@
+Welcome!
+The name of the parking lot is Generic Parking Lot.
+
+Total Parking capacity: 250
+
+Hourly Parking Rate: 
+
+4-wheelers: ₹30 
+2-wheelers: ₹20
+Autorickshaws: ₹25
+
+Reservation Hourly Rate:
+
+4-wheelers: ₹40
+2-wheelers: ₹30
+Autorickshaws: ₹35
+
+Booking Process:
+
+-> In the chatbot window, tell the chatbot you want a reservation.
+-> Input the date you want to reserve your parking space and the end duration.
+-> If space is available, the bot will ask further information.
+-> Enter your aadhar number, type of vehicle, date and time you want to reserve your spot.
+-> The reservation will be affirmed by an administrator. Please wait for sometime.
+-> After receiving confirmation, the reservation would be confirmed. 
+
+In case of any issue, the customer should use the contacts below:
+
++91 11111 11111
++91 12345 67890
+Email: generic.parking@parking.com

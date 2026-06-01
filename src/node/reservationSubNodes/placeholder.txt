@@ -1,0 +1,27 @@
+approval_result = interrupt({
+        "request_id": request_id,
+        "aadhar": state["aadhar"],
+        "message": "Awaiting admin approval"
+    })
+    if approval_result == "approved":
+        reservationRequestInsert(state["aadhar"], request_id=request_id, status = "approved")
+        return Command(
+            update = {
+                "messages": [AIMessage(f"Reservation request successful. Please note down the request_id: {request_id}")],
+                "started" : True,
+                "aadhar": None,
+                "date": None,
+                "time": None,
+                "awaiting_field": None,
+                "errors": None
+                },
+            goto = END
+        )
+    else:
+        reservationRequestInsert(state["aadhar"], request_id=request_id, status = "rejected")
+        return Command(
+            update = {
+                "messages": [AIMessage("Reservation failed due to a insertion error, try again later")],
+                },
+            goto = END
+        )
